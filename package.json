@@ -20,7 +20,7 @@
   "type": "module",
   "dependencies": {
     "@libp2p/peer-store": "11.0.22",
-    "@vendure/dashboard": "3.6.4",
+    "@vendure/dashboard": "3.6.5",
     "paella-core": "1.50.5"
   }
 }
